@@ -27,3 +27,8 @@ dependencies = [
 [project-urls]
 "Homepage" = "https://github.com/COR-OPT/gdpolyak"
 "Bug Tracker" = "https://github.com/COR-OPT/gdpolyak/issues"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.12.12",
+]
