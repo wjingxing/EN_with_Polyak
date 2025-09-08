@@ -9,6 +9,7 @@ __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
+*.egg-info
 
 # Logs
 *.log
@@ -17,3 +18,6 @@ __pycache__/
 .vscode/
 .idea/
 *.swp
+
+# uv byproducts
+uv.lock
